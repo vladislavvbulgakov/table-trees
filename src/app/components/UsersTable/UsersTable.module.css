@@ -1,0 +1,45 @@
+.nameCell {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.expandButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 20px;
+    height: 20px;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+.expandButton svg {
+    display: block;
+}
+
+.placeholder {
+    visibility: hidden;
+}
+
+.expandButton:hover:not(.placeholder) {
+    color: var(--color-accent);
+}
+
+.nameText {
+    white-space: nowrap;
+}
+
+.active {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.inactive {
+    color: #9aa7b1;
+}

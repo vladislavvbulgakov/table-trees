@@ -1,0 +1,16 @@
+.layout {
+    display: flex;
+    gap: 24px;
+    padding: 24px;
+    width: 100%;
+}
+
+.sidebar {
+    width: 160px;
+    flex-shrink: 0;
+}
+
+.content {
+    flex: 1;
+    min-width: 0;
+}
